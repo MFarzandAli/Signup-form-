@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Management App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.3/dist/sweetalert2.all.min.js"></script>
+</head>
+
+<body>
+    <h1 class="top">Car Management App</h1>
+    <div class="background-img"></div>
+    <div class="btn">
+        <button class="nav-btn" onclick="navbtn()">SignUp</button>
+    </div>
+
+    <div class="welcome-box" id="welcomeBox">
+        <h1>Welcome <span id="welcomName"></span> to Car Management App</h1>
+        <p>Discover a smarter way to explore your dream car! Our Car Management App is designed to make your search
+            simple, quick, and exciting. From classic favorites to modern powerhouses, we bring every car detail right
+            to your fingertips. Just enter your preferred brand and model, and let the magic begin your perfect match
+            awaits you! Whether you’re curious about specs, style, or performance, this platform helps you find the car
+            that truly fits your personality and lifestyle.</p>
+        <div class="btn-container">
+            <button class="start-btn" onclick="showForm()">Find Your Car</button>
+            <button class="start-btn2" onclick="showList()">Go To List</button>
+        </div>
+    </div>
+
+    <div class="signUp" id="signUp">
+        <h2 class="h2-su">SignUp</h2>
+        <p>It's free and only takes a minute</p>
+        <input type="text" id="text" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Create Password">
+        <input type="password" id="confirm-password" placeholder="Confirm Password">
+        <button class="btn-signUp" onclick="signUp()">Sign Up</button>
+        <p>Already have an account ? <a href="#" onclick="goToLogin()">Login</a></p>
+        <div class="divider">
+            <p>OR</p>
+        </div>
+        <div class="links">
+            <a href="https://www.linkedin.com/in/muhammad-farzand-ali-986a93325/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://github.com/MFarzandAli" target="_blank"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </div>
+
+    <div class="login" id="login">
+        <h2 class="h2-login">Login</h2>
+        <input type="Email" id="l-email" placeholder="Email">
+        <input type="password" id="l-password" placeholder="Password">
+        <button class="l-btn" onclick="login()">Login</button>
+        <p>Don't have an account ? <a href="#" onclick="goback()">Signup</a></p>
+        <div class="divider">
+            <p>OR</p>
+        </div>
+        <div class="links">
+            <a href="https://www.linkedin.com/in/muhammad-farzand-ali-986a93325/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://github.com/MFarzandAli" target="_blank"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </div>
+
+    <div class="listBox" id="listBox">
+        <div class="div1" id="div1"></div>
+        <div class="div2" id="div2"></div>
+        <div class="div3" id="div3"></div>
+        <div class="div4" id="div4"></div>
+        <div class="div5" id="div5"></div>
+        <div class="div6" id="div6"></div>
+        <div class="div7" id="div7"></div>
+        <div class="div8" id="div8"></div>
+        <div class="div9" id="div9"></div>
+        <button class="go-back" onclick="goback()"> Go Back</button>
+    </div>
+
+    <div class="form-box" id="form-box">
+        <h2>Enter Car Details</h2>
+        <label>Brand</label>
+        <input type="text" id="brand" placeholder="e.g. Toyota" onkeydown="info(event)">
+        <label>Model Name</label>
+        <input type="text" id="model" placeholder="e.g. Corolla" onkeydown="info(event)">
+        <label>Model Year</label>
+        <input type="number" id="year" placeholder="e.g. 2020, 2025 (Optional)" onkeydown="info(event)">
+        <label>Color</label>
+        <input type="text" id="color" placeholder="e.g. Red, Blue (Optional)" onkeydown="info(event)">
+        <br><br>
+        <button class="button" onclick="findCar()">Submit</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
